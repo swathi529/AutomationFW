@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [MyTestSuite]">
+  <test thread-count="2" parallel="methods" name="Test1(failed)">
+    <classes>
+      <class name="Tests.HomeTest">
+        <methods>
+          <include name="calenderTest"/>
+          <include name="setupReport"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="tear"/>
+          <include name="Homepageshop"/>
+        </methods>
+      </class> <!-- Tests.HomeTest -->
+      <class name="Tests.BusSearchTest">
+        <methods>
+          <include name="verifyNewlyAddedBusAndPrice"/>
+          <include name="setupReport"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="tear"/>
+        </methods>
+      </class> <!-- Tests.BusSearchTest -->
+      <class name="Tests.LoginTest">
+        <methods>
+          <include name="setupReport"/>
+          <include name="invalidLogin"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="tear"/>
+          <include name="validLogin"/>
+        </methods>
+      </class> <!-- Tests.LoginTest -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [MyTestSuite] -->

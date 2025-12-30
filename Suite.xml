@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="MyTestSuite" parallel="methods" thread-count="2">
+
+<listeners>
+    <listener class-name="listeners.TestListener"/>
+</listeners>
+    <test name="Test1">
+        <classes>
+            <class name="Tests.AcoountmanagementTest"/>
+            <class name="Tests.HomeTest"/>
+            <class name="Tests.LoginTest"/>
+            <class name="Tests.RemovecartTest"/>
+            <class name="Tests.SearchTest"/>
+            <class name="Tests.BusSearchTest"/>
+
+        </classes>
+    </test>
+
+</suite>
